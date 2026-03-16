@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Malla Curricular - Odontología UMSS</title>
+    <meta name="description"
+        content="Malla curricular interactiva de la carrera de Odontología - Universidad Mayor de San Simón (UMSS)">
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+    <link rel="manifest" href="assets/icons/site.webmanifest">
+    <link rel="shortcut icon" href="assets/icons/favicon.ico">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+    <div class="overlay"></div>
+
+    <!-- Confetti canvas -->
+    <canvas id="confettiCanvas"></canvas>
+
+    <!-- Search bar -->
+    <div class="search-bar">
+        <span class="search-icon">🔍</span>
+        <input type="text" id="searchInput" placeholder="Buscar materia..." autocomplete="off">
+        <button class="search-clear" id="searchClear" style="display:none;">✕</button>
+    </div>
+
+    <header>
+        <h1>MALLA CURRICULAR</h1>
+        <p>DETECCIÓN DE AVANCE · ODONTOLOGÍA — UMSS</p>
+    </header>
+
+    <div class="grid-container" id="mallaGrid">
+        <!-- Cargado dinámicamente -->
+    </div>
+
+    <!-- Detail panel (slide-in) -->
+    <div class="detail-panel" id="detailPanel">
+        <button class="detail-close" id="detailClose">✕</button>
+        <div class="detail-content" id="detailContent"></div>
+    </div>
+    <div class="detail-backdrop" id="detailBackdrop"></div>
+
+    <div class="stats-bar">
+        <div class="progress-ring-container">
+            <svg class="progress-ring" width="48" height="48">
+                <circle class="progress-ring-bg" cx="24" cy="24" r="20" />
+                <circle class="progress-ring-fill" id="progressRing" cx="24" cy="24" r="20" />
+            </svg>
+            <span class="progress-ring-text" id="progressPercent">0%</span>
+        </div>
+        <div class="stats-info">
+            <span class="stats-label">Progreso</span>
+            <span id="progressText">0/0</span>
+        </div>
+        <div class="stats-divider"></div>
+        <div class="stats-years" id="statsYears"></div>
+        <button class="btn-reset" onclick="resetProgress()">Reiniciar</button>
+    </div>
+
+    <!-- Toast container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="assets/script.js"></script>
+
+</body>
+
+</html>

@@ -62,7 +62,7 @@ malla-odontologia-umss/
 
 ```bash
 # 1. Clonar el repositorio
-git clone https://github.com/Dist13AndrCh/malla-odontologia-umss.git
+git clone https://github.com/Bass-avg/malla-odontologia-umss.git
 
 # 2. Abrir en el navegador
 start index.html
@@ -176,5 +176,7 @@ start index.html
 ---
 
 <p align="center">
-  <i>「 Tu sonrisa empieza aquí 」</i> 🦷
+  <i>「 Tu sonrisa empieza aquí 」
+      Sr.Bass
+  </i> 🦷
 </p>
